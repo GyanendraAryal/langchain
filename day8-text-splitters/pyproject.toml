@@ -1,0 +1,23 @@
+[project]
+name = "day8-text-splitters"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "docling-slim[format-pdf-docling]>=2.159.0",
+    "grandalf>=0.8",
+    "langchain>=1.5.3",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.3",
+    "langchain-docling>=3.0.0",
+    "langchain-openai>=1.8.8",
+    "langchain-text-splitters>=1.2.0",
+    "openai>=3.66.0",
+    "pydantic>=2.14.4",
+    "pypdf>=7.3.1",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
